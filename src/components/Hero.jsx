@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowRight, Calendar, CheckCircle2, FileText, Sparkles } from "lucide-react";
 import { siteConfig } from "@/data/config";
 
@@ -73,10 +74,13 @@ export default function Hero() {
               <div className="relative overflow-hidden rounded-3xl border border-slate-700/80 bg-[#111827] p-4 shadow-2xl">
                 {/* Portrait Aspect Container */}
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
-                  <img
+                  <Image
                     src={siteConfig.teacher.portraitImage}
                     alt={siteConfig.teacher.fullTitle}
-                    className="h-full w-full object-cover object-top"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 400px"
+                    className="object-cover object-top"
+                    priority
                   />
                 </div>
 
