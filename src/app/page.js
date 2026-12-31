@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import StatsBar from "@/components/StatsBar";
 import Timetable from "@/components/Timetable";
+import McqQuiz from "@/components/McqQuiz";
 import VideoLessons from "@/components/VideoLessons";
 import Resources from "@/components/Resources";
 import Results from "@/components/Results";
@@ -19,6 +20,7 @@ export default function HomePage() {
         <Hero />
         <StatsBar />
         <Timetable />
+        <McqQuiz />
         <VideoLessons />
         <Resources />
         <Results />
