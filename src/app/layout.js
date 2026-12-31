@@ -9,8 +9,31 @@ const notoSinhala = Noto_Sans_Sinhala({
 });
 
 export const metadata = {
+  metadataBase: new URL("http://165.22.217.110"),
   title: `${siteConfig.academyName} | ${siteConfig.teacher.fullTitle}`,
   description: siteConfig.teacher.bio,
+  openGraph: {
+    title: `${siteConfig.academyName} — ${siteConfig.teacher.name}`,
+    description: siteConfig.tagline,
+    url: "/sanjaya/",
+    siteName: siteConfig.academyName,
+    images: [
+      {
+        url: "/sanjaya/images/teacher.jpg",
+        width: 800,
+        height: 1000,
+        alt: siteConfig.teacher.fullTitle,
+      },
+    ],
+    locale: "si_LK",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.academyName} — ${siteConfig.teacher.name}`,
+    description: siteConfig.tagline,
+    images: ["/sanjaya/images/teacher.jpg"],
+  },
 };
 
 export default function RootLayout({ children }) {
