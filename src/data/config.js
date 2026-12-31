@@ -1,0 +1,174 @@
+export const siteConfig = {
+  academyName: "Vertex ගණිත පන්තිය",
+  tagline: "තර්කානුකූලව සහ සරලව ගණිතය ඉගෙනගෙන විශිෂ්ට A සාමාර්ථයක් කරා",
+  teacher: {
+    name: "සංජය දේශප්‍රිය",
+    credentials: "B.Sc. (Mathematics)",
+    subjects: "සා/පෙළ සිංහල මාධ්‍ය ගණිතය",
+    fullTitle: "සංජය දේශප්‍රිය – B.Sc. (Mathematics) | සා/පෙළ සිංහල මාධ්‍ය ගණිතය",
+    bio: "තර්කානුකූලව සහ සරලව ගණිතය ඉගෙනගෙන විශිෂ්ට A සාමාර්ථයක් කරා — කතරගම හා අවට ප්‍රදේශ සඳහා සාමාන්‍ය පෙළ සිංහල මාධ්‍ය තනි (Individual) සහ කණ්ඩායම් (Group) ගණිත පන්ති.",
+    portraitImage: "/images/teacher.jpg",
+    portraitPlaceholderText: "ගුරුතුමාගේ ඡායාරූපය (සංජය දේශප්‍රිය)",
+  },
+
+  // Use international format without '+' or spaces for wa.me links
+  whatsappNumber: "94727099380",
+  displayPhone: "+94 72 709 9380",
+  email: "info@vertexmaths.lk",
+  locationSummary: "කතරගම • තනි (Individual) සහ කණ්ඩායම් (Group) පන්ති",
+
+  hero: {
+    badge: "2027 නව වසරේ බඳවා ගැනීම් ඇරඹුණා",
+    headline: "සාමාන්‍ය පෙළ ගණිතයට විශිෂ්ට A සාමාර්ථයක්...",
+    subheadline:
+      "2027 නව වසරේ 10 සහ 11 ශ්‍රේණි (සිංහල මාධ්‍ය) — තනි (Individual) සහ කණ්ඩායම් (Group) පන්ති සඳහා දැන්ම අමතන්න.",
+    primaryCta: "පන්ති කාලසටහන බලන්න",
+    secondaryCta: "නොමිලේ ආදර්ශ ප්‍රශ්න පත්‍ර",
+    highlights: [
+      "තනි (Individual) සහ කණ්ඩායම් (Group) පන්ති",
+      "100% විෂය නිර්දේශය ආවරණය",
+      "මුද්‍රිත නිබන්ධන සහ ප්‍රශ්න පත්‍ර සාකච්ඡාව",
+    ],
+  },
+
+  navLinks: [
+    { label: "මුල් පිටුව", href: "#home" },
+    { label: "කාලසටහන", href: "#timetable" },
+    { label: "ආදර්ශ පත්‍ර", href: "#resources" },
+    { label: "ප්‍රතිඵල", href: "#results" },
+    { label: "ලියාපදිංචිය", href: "#contact" },
+  ],
+
+  stats: [
+    {
+      label: "ඉගැන්වීමේ පළපුරුද්ද",
+      value: "වසර 10 ක්",
+      detail: "සා/පෙළ ගණිතය විශේෂඥ මඟපෙන්වීම",
+      icon: "Award",
+    },
+    {
+      label: "විශිෂ්ට ප්‍රතිඵල",
+      value: "A සාමාර්ථ",
+      detail: "සිසුන් විශාල පිරිසකට A සාමාර්ථ",
+      icon: "TrendingUp",
+    },
+    {
+      label: "ආදර්ශ ප්‍රශ්න පත්‍ර",
+      value: "100% විෂය නිර්දේශය",
+      detail: "පසුගිය විභාග සහ ඉලක්ක ප්‍රශ්න පත්‍ර",
+      icon: "Trophy",
+    },
+    {
+      label: "පන්ති ක්‍රමවේදය",
+      value: "Individual & Group",
+      detail: "තනි සහ කණ්ඩායම් පන්ති සඳහා අමතන්න",
+      icon: "Globe",
+    },
+  ],
+
+  timetableCategories: [
+    "සියල්ල",
+    "11 ශ්‍රේණිය (සිංහල මාධ්‍ය)",
+    "10 ශ්‍රේණිය (සිංහල මාධ්‍ය)",
+  ],
+
+  timetable: [
+    {
+      id: 1,
+      stream: "11 ශ්‍රේණිය (සිංහල මාධ්‍ය)",
+      subject: "11 ශ්‍රේණිය - 2027 සා/පෙළ (Revision / Paper Class)",
+      medium: "සිංහල මාධ්‍ය",
+      day: "සෙනසුරාදා (ළඟදීම ආරම්භ වේ)",
+      time: "පෙ.ව. 8.00 - 11.00 (තාවකාලික)",
+      hall: "කතරගම (Group / Individual)",
+      mode: "තනි සහ කණ්ඩායම් පන්ති",
+      badge: "Revision / Paper",
+    },
+    {
+      id: 2,
+      stream: "10 ශ්‍රේණිය (සිංහල මාධ්‍ය)",
+      subject: "10 ශ්‍රේණිය - Theory සහ ප්‍රශ්න පත්‍ර",
+      medium: "සිංහල මාධ්‍ය",
+      day: "ඉරිදා (ළඟදීම ආරම්භ වේ)",
+      time: "ප.ව. 2.00 - 4.30 (තාවකාලික)",
+      hall: "කතරගම (Group / Individual)",
+      mode: "තනි සහ කණ්ඩායම් පන්ති",
+      badge: "2027 නව පන්ති",
+    },
+  ],
+
+  resources: [
+    {
+      id: "res-1",
+      title: "11 ශ්‍රේණිය - පළමු වාර ආදර්ශ ප්‍රශ්න පත්‍රය",
+      category: "11 ශ්‍රේණිය ගණිතය",
+      type: "PDF",
+      description: "සම්පූර්ණ I සහ II කොටස් සහිත ආදර්ශ ප්‍රශ්න පත්‍රය.",
+      downloadUrl: "#resources",
+    },
+    {
+      id: "res-2",
+      title: "සා/පෙළ ගණිතය - වැදගත් සූත්‍ර එකතුව",
+      category: "සූත්‍ර අත්පොත",
+      type: "PDF",
+      description: "විභාගයට අත්‍යවශ්‍ය සියලුම ගණිත සූත්‍ර කෙටි සටහන් ලෙස.",
+      downloadUrl: "#resources",
+    },
+    {
+      id: "res-3",
+      title: "ජ්‍යාමිතිය ප්‍රමේයයන් සරලව",
+      category: "ජ්‍යාමිතිය",
+      type: "PDF",
+      description: "සා/පෙළ ජ්‍යාමිතිය ගැටලු පහසුවෙන් විසඳීමට සරල මඟපෙන්වීම.",
+      downloadUrl: "#resources",
+    },
+  ],
+
+  testimonials: [
+    {
+      id: "t-1",
+      name: "කවිඳු මධුෂාන්",
+      school: "කතරගම ජාතික පාසල",
+      result: "A සාමාර්ථය • ගණිතය",
+      batch: "සා/පෙළ සිංහල මාධ්‍ය",
+      quote:
+        "සර්ගේ සරල ඉගැන්වීමේ ක්‍රමය නිසා අමාරු ජ්‍යාමිතිය ගැටලු පවා ඉතා පහසුවෙන් විසඳන්න පුළුවන් වුණා.",
+    },
+    {
+      id: "t-2",
+      name: "සෙව්මිණි රත්නායක",
+      school: "තිස්සමහාරාම මධ්‍ය මහා විද්‍යාලය",
+      result: "9 A's • විශිෂ්ට සාමාර්ථ",
+      batch: "කුඩා කණ්ඩායම් පන්තිය",
+      quote:
+        "කුඩා කණ්ඩායම් පන්තිය නිසා සර්ගෙන් අපහසු තැන් ළඟින්ම අහගෙන සම්පූර්ණ විෂය නිර්දේශයම ආවරණය කරගත්තා.",
+    },
+    {
+      id: "t-3",
+      name: "දිනෙත් කුමාර",
+      school: "දෙබරවැව ජාතික පාසල",
+      result: "A සාමාර්ථය • ගණිතය",
+      batch: "Revision & Paper Class",
+      quote:
+        "Paper Class එකේදී කාලය කළමනාකරණය කරගෙන ප්‍රශ්න පත්‍රයට මුහුණ දෙන ආකාරය ඉගෙනගැනීම මට ලොකු ශක්තියක් වුණා.",
+    },
+  ],
+
+  batchOptions: [
+    "10 ශ්‍රේණිය - සිංහල මාධ්‍ය (Group Class - 2027)",
+    "10 ශ්‍රේණිය - සිංහල මාධ්‍ය (Individual Class - 2027)",
+    "11 ශ්‍රේණිය - සිංහල මාධ්‍ය (Group Class - 2027)",
+    "11 ශ්‍රේණිය - සිංහල මාධ්‍ය (Individual Class - 2027)",
+  ],
+
+  socialLinks: {
+    youtube: "#",
+    facebook: "#",
+    telegram: "#",
+  },
+};
+
+export function buildWhatsAppUrl(message) {
+  const encoded = encodeURIComponent(message);
+  return `https://wa.me/${siteConfig.whatsappNumber}?text=${encoded}`;
+}
